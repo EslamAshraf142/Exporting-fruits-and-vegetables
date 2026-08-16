@@ -2,7 +2,7 @@ import frappe
 
 def cal_igst(self, method):
 	# for Overseas or SEZ
-	if self.gst_category == "Overseas" or self.gst_category == "SEZ":
+	if self.get("gst_category") == "Overseas" or self.get("gst_category") == "SEZ":
 		igst_acc = frappe.db.get_value('GST Account', {'parent': 'GST Settings', 'company': self.company, 'account_type': "Output"}, ['igst_account'])
 		if igst_acc:
 			if not self.taxes:

@@ -42,7 +42,7 @@ def calculate_total(self):
 	total_fob_value = 0
 	total_pallets = 0
 
-	if self.gst_category == "Overseas" and not self.manually_enter_fob_value and self.freight_calculated in ["By Qty", "By Amount"] and self.shipping_terms not in ["CIF", "CFR", "CNF", "CPT"]:
+	if self.get("gst_category") == "Overseas" and not self.manually_enter_fob_value and self.freight_calculated in ["By Qty", "By Amount"] and self.shipping_terms not in ["CIF", "CFR", "CNF", "CPT"]:
 		frappe.msgprint(f"To calculate item wise freight please ensure shipping terms are set either of {frappe.bold('CIF, CFR, CNF OR CPT')}.")
 
 	for row in self.items:
@@ -64,7 +64,7 @@ def calculate_total(self):
 		pallet = flt(row.pallet_weight) * flt(row.total_pallets)
 		row.gross_wt = flt(row.total_tare_weight) + (flt(row.qty) * (flt(row.weight_per_unit) or 1)) + flt(pallet)
 		
-		if not self.manually_enter_fob_value and self.gst_category == "Overseas":
+		if not self.manually_enter_fob_value and self.get("gst_category") == "Overseas":
 			if self.shipping_terms in ["CIF", "CFR", "CNF", "CPT"]:
 				row.fob_value = flt(row.base_amount) - flt(row.freight * self.conversion_rate) - flt(row.insurance * self.conversion_rate)
 			else:
@@ -465,16 +465,17 @@ def create_jv(self):
 				self.db_set("meis_jv", meis_jv.name)
 
 def create_brc(self):
-	if frappe.db.get_value('Address', self.customer_address, 'country') != "India" and frappe.db.exists("DocType", "BRC Management"):
-		brc = frappe.new_doc("BRC Management")
-		brc.invoice_no = self.name
-		if not self.is_return and self.shipping_bill_number and self.shipping_bill_date and self.rounded_total:
-			brc.append("shipping_bill_details", {
-				"shipping_bill": self.shipping_bill_number,
-				"shipping_date": self.shipping_bill_date,
-				"shipping_bill_amount": self.rounded_total
-			})
-		brc.save(ignore_permissions=True)
+	if frappe.db.get_value('Address', self.customer_address, 'country') != "India":
+		if frappe.db.exists("DocType", "BRC Management"):
+			brc = frappe.new_doc("BRC Management")
+			brc.invoice_no = self.name
+			if not self.is_return and self.get('shipping_bill_number') and self.get('shipping_bill_date') and self.rounded_total:
+				brc.append("shipping_bill_details", {
+						"shipping_bill": self.get('shipping_bill_number'),
+						"shipping_date": self.get('shipping_bill_date'),
+						"shipping_bill_amount": self.rounded_total
+					})
+			brc.save(ignore_permissions=True)
 
 
 def cancel_export_lic(self):

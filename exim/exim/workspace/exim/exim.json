@@ -1,0 +1,391 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"exim_main_header\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Your Shortcuts</b></span>\",\"col\":12}},{\"id\":\"sc_0\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Exim Settings\",\"col\":3}},{\"id\":\"sc_1\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Export Document\",\"col\":3}},{\"id\":\"sc_2\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Forward Booking\",\"col\":3}},{\"id\":\"sc_3\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"BRC Management\",\"col\":3}},{\"id\":\"sc_4\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Advance Authorisation License\",\"col\":3}},{\"id\":\"sc_5\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Duty DrawBack Claim\",\"col\":3}},{\"id\":\"sc_6\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Rodtep Claim\",\"col\":3}},{\"id\":\"sp1\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"cards_header\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Reports &amp; Masters</b></span>\",\"col\":12}},{\"id\":\"card_0\",\"type\":\"card\",\"data\":{\"card_name\":\"Export & Import Documents\",\"col\":4}},{\"id\":\"card_1\",\"type\":\"card\",\"data\":{\"card_name\":\"Claims & Duties\",\"col\":4}},{\"id\":\"card_2\",\"type\":\"card\",\"data\":{\"card_name\":\"Forward Booking\",\"col\":4}},{\"id\":\"card_3\",\"type\":\"card\",\"data\":{\"card_name\":\"Shipment & Finance\",\"col\":4}},{\"id\":\"card_4\",\"type\":\"card\",\"data\":{\"card_name\":\"Settings & Masters\",\"col\":4}},{\"id\":\"card_5\",\"type\":\"card\",\"data\":{\"card_name\":\"Reports\",\"col\":4}}]",
+ "creation": "2026-07-18 20:57:53.088233",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "agriculture",
+ "idx": 0,
+ "indicator_color": "",
+ "is_hidden": 0,
+ "label": "Exim",
+ "links": [
+  {
+   "hidden": 0,
+   "icon": "file",
+   "is_query_report": 0,
+   "label": "Export & Import Documents",
+   "link_count": 0,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Export Document",
+   "link_count": 0,
+   "link_to": "Export Document",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Advance Authorisation License",
+   "link_count": 0,
+   "link_to": "Advance Authorisation License",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "BRC Management",
+   "link_count": 0,
+   "link_to": "BRC Management",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Sales Invoice Document Check",
+   "link_count": 0,
+   "link_to": "Sales Invoice Document Check",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Document Check",
+   "link_count": 0,
+   "link_to": "Document Check",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Document Expiry",
+   "link_count": 0,
+   "link_to": "Document Expiry",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Document Paper",
+   "link_count": 0,
+   "link_to": "Document Paper",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "icon": "tool",
+   "is_query_report": 0,
+   "label": "Claims & Duties",
+   "link_count": 0,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Duty DrawBack Claim",
+   "link_count": 0,
+   "link_to": "Duty DrawBack Claim",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Rodtep Claim",
+   "link_count": 0,
+   "link_to": "Rodtep Claim",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "LUT Detail",
+   "link_count": 0,
+   "link_to": "LUT Detail",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "icon": "chart-line",
+   "is_query_report": 0,
+   "label": "Forward Booking",
+   "link_count": 0,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Forward Booking",
+   "link_count": 0,
+   "link_to": "Forward Booking",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "icon": "invoice",
+   "is_query_report": 0,
+   "label": "Shipment & Finance",
+   "link_count": 0,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Pre Shipment",
+   "link_count": 0,
+   "link_to": "Pre Shipment",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Post Shipment",
+   "link_count": 0,
+   "link_to": "Post Shipment",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Contract Term",
+   "link_count": 0,
+   "link_to": "Contract Term",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "icon": "setting-gear",
+   "is_query_report": 0,
+   "label": "Settings & Masters",
+   "link_count": 0,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Exim Settings",
+   "link_count": 0,
+   "link_to": "Exim Settings",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Port Details",
+   "link_count": 0,
+   "link_to": "Port Details",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Packaging Material",
+   "link_count": 0,
+   "link_to": "Packaging Material",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Range and Division",
+   "link_count": 0,
+   "link_to": "Range and Division",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "icon": "dashboard",
+   "is_query_report": 0,
+   "label": "Reports",
+   "link_count": 0,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "APEDA Return Exim",
+   "link_count": 0,
+   "link_to": "APEDA RETURN EXIM",
+   "link_type": "Report",
+   "onboard": 0,
+   "report_ref_doctype": "Sales Invoice",
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Hedging Details",
+   "link_count": 0,
+   "link_to": "Hedging Details",
+   "link_type": "Report",
+   "onboard": 0,
+   "report_ref_doctype": "Sales Order",
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Canning Operations",
+   "link_count": 0,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Raw Material Inspection",
+   "link_count": 0,
+   "link_to": "Raw Material Inspection",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Canning Production Record",
+   "link_count": 0,
+   "link_to": "Canning Production Record",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Container Stuffing Plan",
+   "link_count": 0,
+   "link_to": "Container Stuffing Plan",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Health Certificate Request",
+   "link_count": 0,
+   "link_to": "Health Certificate Request",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2026-07-18 22:47:10.402626",
+ "modified_by": "Administrator",
+ "module": "Exim",
+ "name": "Exim",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 0.0,
+ "shortcuts": [
+  {
+   "color": "#61b590",
+   "doc_view": "",
+   "label": "Exim Settings",
+   "link_to": "Exim Settings",
+   "type": "DocType"
+  },
+  {
+   "color": "#2490ef",
+   "doc_view": "",
+   "label": "Export Document",
+   "link_to": "Export Document",
+   "type": "DocType"
+  },
+  {
+   "color": "#7578f6",
+   "doc_view": "",
+   "label": "Forward Booking",
+   "link_to": "Forward Booking",
+   "type": "DocType"
+  },
+  {
+   "color": "#ff6b6b",
+   "doc_view": "",
+   "label": "BRC Management",
+   "link_to": "BRC Management",
+   "type": "DocType"
+  },
+  {
+   "color": "#ecad4b",
+   "doc_view": "",
+   "label": "Advance Authorisation License",
+   "link_to": "Advance Authorisation License",
+   "type": "DocType"
+  },
+  {
+   "color": "#449CF0",
+   "doc_view": "",
+   "label": "Duty DrawBack Claim",
+   "link_to": "Duty DrawBack Claim",
+   "type": "DocType"
+  },
+  {
+   "color": "#CB4B71",
+   "doc_view": "",
+   "label": "Rodtep Claim",
+   "link_to": "Rodtep Claim",
+   "type": "DocType"
+  }
+ ],
+ "title": "Exim"
+}

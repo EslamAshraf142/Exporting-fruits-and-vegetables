@@ -1,163 +1,113 @@
-# EXIM App for ERPNext
+# Exporting Fruits and Vegetables (EXIM Management) for ERPNext
 
-**Export-Import Management Solution**  
-**Developed by [FinByz Tech Pvt. Ltd.](https://finbyz.tech)**
+<div align="center">
 
----
+**A Complete Export-Import, Agricultural Produce Processing, and Shipping Management Solution for ERPNext v15+**
 
-## Overview
+[![License: GPL-3.0](https://img.shields.io/badge/License-GPL%203.0-blue.svg)](license.txt)
+[![Frappe Version](https://img.shields.io/badge/Frappe-v15+-orange.svg)](https://github.com/frappe/frappe)
+[![ERPNext Version](https://img.shields.io/badge/ERPNext-v15+-green.svg)](https://github.com/frappe/erpnext)
 
-The EXIM App for ERPNext streamlines the export-import process by automating every stage — from Proforma Invoice to Export Benefit Claims, Forward Contracts, and License Compliance.  
-
-It ensures compliance, accuracy, and transparency in international trade by minimizing manual work and enabling real-time tracking of export activities.
-
-### Key Objectives
-- Automate documentation and compliance workflows  
-- Eliminate manual errors and data duplication  
-- Improve claim management and currency tracking  
-- Ensure LC and license adherence  
-- Enhance financial visibility and control  
+</div>
 
 ---
 
-## 1. Setup
+## 🌟 Overview
 
-### Prerequisites
-Before installing the EXIM App, ensure the following:
-- ERPNext version 14 or later is installed and running  
-- User has System Manager or Administrator role  
-- Company and Customer Master are configured in ERPNext  
-- Relevant export data fields (ports, incoterms, LC details) are defined  
+The **Exporting Fruits and Vegetables (EXIM)** application for ERPNext provides an end-to-end management lifecycle for agricultural exporters, packhouses, canning plants, and global food traders. 
 
-### Installation
+It equips ERPNext with full traceability from the farm gate to the export container, automating complex weight calculations, shrinkage loss, yield percentage, international shipping documentation, container stuffing plans, and compliance certifications.
 
-Navigate to your ERPNext bench directory:
+---
+
+## 🚜 Complete Agricultural Export Lifecycle (Farm to Container)
+
+```mermaid
+graph TD
+    A[1. Farm Gate Weighing<br/>Raw Material Purchase] --> B[2. Factory Receiving Scale<br/>Auto Transport Shrinkage %]
+    B --> C[3. Sorting, Peeling & Canning<br/>Production Run]
+    C --> D[4. Drained Weight & Yield Calculation<br/>Net vs Drained Wt]
+    D --> E[5. Export Commercial Invoice<br/>FOB/CIF, Incoterms, Currency]
+    E --> F[6. Container Stuffing Plan<br/>Pallet Distribution & Max Payload]
+    F --> G[7. Phytosanitary & Health Certificates<br/>NFSA / Lab Quality Inspection]
+    G --> H[8. Bill of Lading & Customs 46<br/>BRC & Export Rebates Tracking]
+```
+
+---
+
+## 📋 Step-by-Step Business Cycle
+
+### 1️⃣ Raw Material Receiving & Transport Shrinkage (استلام الخامات وفحص الجودة)
+- **First Weighing Scale (Farm Gate Wt):** Records the departure weight from the agricultural field.
+- **Second Weighing Scale (Factory Receiving Wt):** Records the gross weight upon arriving at the packhouse.
+- **Automated Transport Shrinkage:** System automatically subtracts weights and logs transport loss percentage (فاقد النقل والتجفيف).
+- **Quality & Sugar Brix Inspection:** Records Brix % (درجة السكر), defects percentage, and quality approval before entering lines.
+
+### 2️⃣ Production, Canning & Yield Ratio (الإنتاج، التعليب والتصافي)
+- **Batch Processing:** Converts raw agricultural produce into finished canned or IQF frozen items (e.g. Mango Chunks in Syrup / Frozen Strawberry).
+- **Net Weight vs. Drained Weight:** Distinguishes between gross packaging weight (e.g. 400g) and solid drained weight (250g).
+- **Automated Yield Calculation (نسبة التصافي / العائد):** Divides final drained output weight by raw material input to compute production efficiency automatically.
+
+### 3️⃣ Export Sales Invoice & Incoterms (فاتورة التصدير والبنود الدولية)
+- **Multi-Currency Pricing:** Supports EUR, USD, GBP, SAR, AED with real-time conversion rates.
+- **Automated FOB / Freight / Insurance Deduction:** Seamless calculations for FOB, CIF, CFR, CNF, and CPT terms.
+- **Shipment Classification:** Classify shipments as Premium Grade, Grade A, or Standard for high-level sales analysis.
+
+### 4️⃣ Container Stuffing Plan (خطة تستيف ورص الحاوية)
+- **Container Types & Sizes:** Configured for 20ft, 40ft, and 40ft High-Cube Reefer Containers (حاويات التبريد).
+- **Pallet Breakdown:** Allocates total cartons evenly across pallets (e.g. 400 cartons on 4 wooden pallets).
+- **Max Payload Validation:** Verifies gross weight against container safety thresholds (e.g. 28,000 kg max payload) to prevent maritime overweight violations.
+
+### 5️⃣ Agricultural & Health Certifications (الشهادات الزراعية والصحية)
+- **National Food Safety & Phytosanitary Checks:** Links health certificates (NFSA / سلامة الغذاء) directly to the export invoice.
+- **Lab Sampling:** Tracks inspection dates, lab test status (`Passed` / `Failed`), certificate serial numbers, and validity dates.
+
+### 6️⃣ Export Rebates, Duty Drawback & BRC Management
+- **Duty Drawback & Export Support:** Automatically tracks government export subsidies and creates journal entries upon claim approval.
+- **Bank Realisation Certificate (BRC):** Automates BRC generation and reconciliation against shipping bills.
+- **Forward Contract & Foreign Exchange Hedging:** Mitigates foreign exchange currency volatility.
+
+---
+
+## 📦 Included ERPNext Fixtures (Built-in Configurations)
+
+This repository includes pre-configured fixtures that automatically customize standard ERPNext DocTypes upon installation:
+
+- **240+ Custom Fields** across:
+  - `Company` & `Bank Account` (Export licenses, Swift codes, Port details)
+  - `Sales Invoice` & `Sales Invoice Item` (Shipping terms, FOB, Pallets, Container info)
+  - `Delivery Note` & `Delivery Note Item` (Packing details, Tare weight, Gross weight)
+  - `Sales Order` & `Sales Order Item` (Incoterms, Pre-carriage, Port of Loading/Discharge)
+  - `Purchase Invoice` & `Purchase Receipt`
+- **Property Setters:** Customized layouts and standard field adjustments for international trade.
+- **Workspaces:** Dedicated `Exim` workspace with quick-access navigation.
+- **Arabic Localization:** Complete Arabic translation file (`exim/translations/ar.csv`) covering agricultural export terminology.
+
+---
+
+## 🚀 Installation
+
+### 1. Download and Install App
+
 ```bash
+# Navigate to your bench directory
 cd ~/frappe-bench
-bench get-app exim_app https://github.com/finbyz/exim_app.git
-bench --site yoursite.domain install-app exim_app
+
+# Fetch the repository
+bench get-app https://github.com/EslamAshraf142/Exporting-fruits-and-vegetables.git
+
+# Install on your target site
+bench --site [your-site-name] install-app exim
+
+# Run migrations (automatically applies all fixtures to ERPNext)
+bench --site [your-site-name] migrate
+
+# Restart bench
 bench restart
+```
 
+---
 
-## 2. Initial Configuration
+## 📄 License
 
-Step 1: Enable EXIM Features
-Go to:
-Selling > Setup > EXIM Settings
-
-Set preferences for:
-Export benefit tracking (RoDTEP, Drawback)
-License and LC validation
-Default shipping terms and ports
-
-Step 2: Configure Company Export Information
-Navigate to:
-Accounting > Company
-
-Fill in:
-Port of Loading and Discharge
-Default Inco Terms
-Payment and Shipping Terms
-LC Contract linkage settings
-
-
-## 3. Custom Fields and Compliance
-
-The EXIM App introduces several export-related fields to ERPNext documents to ensure compliance and traceability across the export cycle.
-
-Key Field Additions
-
-Proforma Invoice / Sales Order / Sales Invoice :
-Port of Loading / Discharge
-Inco Terms
-Payment & Shipping Terms
-Container & Shipping Line Details
-
-Contract Terms (LC):
-LC Number and Terms
-Document Requirements and Checks
-Compliance Clauses
-
-Export Benefits:
-RoDTEP and Drawback Rates
-Claim Tracking and Script Numbers
-Automatic Journal Entries
-
-Forward Contract:
-Contract Number, Amount, and Maturity Date
-Utilization and Cancellation Tracking
-
-License Management:
-Advance Authorization License Number
-Item- and Quantity-based Validation
-
-
-## 4. Process Flow
-
-Step 1: Proforma Invoice
-
-Create standardized export quotations with all key details:
-Port, Payment, and Shipping Terms
-Inco Terms and LC references
-
-Convert to Sales Order seamlessly — data auto-flows to later documents.
-
-Step 2: LC Contract Terms:
-Link Contract Terms Document with the Sales Order.
-Record LC details, document requirements, and clauses to ensure compliance.
-
-Step 3: Invoice & Document Generation:
-From the Sales Invoice, navigate to the EXIM section and fill export data.
-System auto-generates all key documents:
-Commercial Invoice
-Packing List
-Export Value Declaration
-Drawback Declaration
-Draft B/L, VGM, and Annexures
-
-Step 4: Export Benefits Tracking:
-Automatically calculate and post RoDTEP and Duty Drawback amounts as receivables.
-Generate claim documents and track submission status directly from ERPNext.
-
-Step 5: Currency Risk Management:
-Maintain and utilize Forward Contracts within Payment Entries.
-Track utilization, handle cancellations, and auto-calculate gain/loss.
-Receive notifications for upcoming maturity dates.
-
-Step 6: License Compliance:
-Record and validate Advance Authorization Licenses for imports/exports.
-System prevents over/under utilization and alerts when nearing limits.
-
-
-## 5. Supported Scenarios:
-Multi-currency and multi-country exports
-RoDTEP and Drawback claim automation
-Forward contract and FX gain/loss tracking
-Duty-free import license validation
-Compliance with LC and export documentation standards
-
-## 6. Benefits
-Operational:
-Automated export documentation
-LC and license compliance validation
-Time-saving with consistent data flow
-
-Financial:
-Maximize RoDTEP/Drawback claims
-Track government receivables in real-time
-Prevent currency losses via forward tracking
-
-Strategic:
-Complete export visibility
-Inbuilt audit trail and team accountability
-Scalable and compliant export operations
-
-
-## Documentation
-Full EXIM App user guide and setup details are available at:
-https://finbyz.tech/exim-app
-
-
-## License
-GNU GPL v3 (see license.txt for details)
-© FinByz Tech Pvt. Ltd. — All Rights Reserved
+This software is licensed under the **GNU General Public License v3.0 (GPL-3.0)** - see the [license.txt](license.txt) file for details.

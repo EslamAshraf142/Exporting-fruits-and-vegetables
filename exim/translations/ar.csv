@@ -1,0 +1,87 @@
+Exim,إدارة تصدير الحاصلات
+Exim Workspace,إدارة تصدير الحاصلات الزراعية
+BRC Management,شهادات التحصيل البنكي للإفراج (BRC)
+Contract Term,عقود التصدير / الاعتمادات المستندية
+Document Papers,الشهادات الزراعية (صحي/منشأ)
+Export Documents,بوالص ومستندات الشحن
+Document Expiry,صلاحيات الشهادات والموافقات
+Duty Drawback,المساندة التصديرية (صندوق دعم الصادرات)
+RODTEP,رد الأعباء التصديرية للجمارك
+Advance Authorisation License,رخص التصدير المسبقة (السماح المؤقت)
+Document Checks,الفحص المعملي والجودة
+Packaging Materials,مواد التعبئة والتغليف
+Port of Loading,ميناء الشحن
+Port of Discharge,ميناء الوصول
+BL No,رقم بوليصة الشحن (BL)
+BL Date,تاريخ البوليصة
+Shipping Bill No,بوليصة الجمارك (البيان 46)
+Vessel No,اسم الباخرة / الرحلة
+Exim Shipping Details,بيانات شحن وتصدير الفاكهة
+Exim Packing Details,تفاصيل تعبئة وتغليف الحاوية
+Total Packages,إجمالي عدد العبوات (الكراتين)
+Marks and No,علامات التشغيلة (Marks)
+Total Pallets,إجمالي البالتات
+Weight after Palletization,الوزن القائم بعد التباليت
+Container Details,تفاصيل الحاوية والتبريد
+Letter of Credit,خطاب الاعتماد المستندي (L/C)
+Hedging Details,تفاصيل التحوط (Hedging)
+Total IGST Amount,إجمالي ضريبة القيمة المضافة
+Amount Hedged,المبلغ المتحوط
+Natural Hedge,التحوط الطبيعي
+Amount Unhedged,المبلغ غير المتحوط
+Container Size,حجم الحاوية
+Number of Containers,عدد الحاويات
+Country of Destination,بلد الوجهة
+Country of Origin,بلد المنشأ
+Pre Carriage By,النقل المسبق بواسطة
+Final Destination,الوجهة النهائية
+Shipping Terms,شروط الشحن
+Freight Calculated,حساب النولون
+Insurance,التأمين
+Insurance Percentage,نسبة التأمين
+Freight,النولون / الشحن
+Manually Enter FOB Value,إدخال قيمة FOB يدوياً
+Total FOB Value,إجمالي قيمة FOB
+Drawback Received,المساندة التصديرية المستلمة
+Duty Drawback JV,قيد المساندة التصديرية
+MEIS JV,قيد تعويضات التصدير
+License No,رقم الرخصة
+License Date,تاريخ الرخصة
+Valid Upto,صالحة حتى
+License Value,قيمة الرخصة
+License Remaining Amount,المبلغ المتبقي من الرخصة
+Approved Qty,الكمية المعتمدة
+Remaining Export Qty,الكمية المتبقية للتصدير
+Export Item,الصنف المٌصدر
+Product Type,نوع المنتج
+Export Licensing Details,تفاصيل تراخيص التصدير
+Add Export Items,إضافة أصناف التصدير
+Import Items,الأصناف المستوردة
+Packaging Description,وصف التعبئة والتغليف
+Dimensions,الأبعاد
+Quantity,الكمية
+Export Document,بوالص ومستندات الشحن
+Document Check,الفحص المعملي والجودة
+Document Paper,الشهادات الزراعية (صحي/منشأ)
+Packaging Material,مواد التعبئة والتغليف
+Forward Booking,الحجوزات المسبقة (الشحن)
+Rodtep Claim,مطالبات رد الأعباء (RODTEP)
+Duty DrawBack Claim,مطالبات المساندة التصديرية
+Reports & Masters,التقارير والبيانات الأساسية
+Export & Import Documents,مستندات التصدير والاستيراد
+Claims & Duties,المطالبات والجمارك
+LUT Detail,تفاصيل خطابات التعهد (LUT)
+Sales Invoice Document Check,فحص مستندات الفاتورة
+Shipment & Finance,الشحن والماليات
+Pre Shipment,ما قبل الشحن
+Post Shipment,ما بعد الشحن
+Settings & Masters,الإعدادات والبيانات الأساسية
+Exim Settings,إعدادات التصدير
+Port Details,بيانات الموانئ
+Range and Division,النطاقات والأقسام
+APEDA Return Exim,تقارير الصادرات الزراعية (APEDA)
+Gross Wt,الوزن القائم
+Net Wt,الوزن الصافي
+No of Packages,عدد العبوات
+Pallet Weight,وزن البالته
+Tare Weight,وزن فارغ
